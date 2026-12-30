@@ -5,18 +5,27 @@ Tengo experiencia en desarrollo de identidad de marca, diseño web, 3D, ilustrac
 
 Busco aportar creatividad, criterio estético y agilidad en el flujo de trabajo de producción tanto digital como gráfica.`;
 
+const bioInicio = `Soy Lucía Villa, tengo 24 años, nací en Rosario, Argentina. Soy Técnica en Diseño Digital (grad. en Instituto Belgrano)
+
+Tengo experiencia en desarrollo de identidad de marca, diseño web, 3D, animación 2D y armado de piezas para redes sociales.
+
+Como lo que más disfruto es ilustrar y crear personajes, trato de aportar ese carácter para que el proyecto tenga vida propia.`;
+
 const SITIO = {
   logo: "img/logo.png", banner: "img/banner.png", foto: "img/foto.png",
   imagenContacto: "img/contacto.png", marca: "img/marca.png",
   instagram: "#", linkedin: "#", behance: "#",   // pegá tus links
-  bio,
+  bio: bioInicio,
+  email: "tumail@ejemplo.com",   // tu mail
+  whatsapp: "",   // ej: "5493410000000" (sin + ni espacios). Vacío = no se muestra
   footer: "Como diseñadora me destaco en la ilustración digital y el diseño gráfico. Pero también tengo experiencia haciendo proyectos de Branding, Diseño 3D y UX/UI.",
   experiencia: [
     ["Proyectos Diseñadora Digital Freelance", "(Julio 2023 - Presente)"],
     ["Diseño de identidad visual completo para Amano Pastas", "[Emprendimiento Gastronómico de Elaboración Artesanal] (logotipo, tipografías, paleta de colores, estética general para redes sociales, creación de mockups y visualización de producto para presentación).\nSeptiembre 2026 - Actualidad"],
     ["Diseño de identidad visual completo para Lulita Nails", "[Estudio de Nail Design] (logotipo, paleta cromática, tipografías, impresión de tarjetas, papelería).\nJulio 2025 - Octubre 2026"],
-    ["Diseño UX - UI", "(Diseño de Página Web) para Refi Comunidad [https://reficomunidad.ar/]"],
-    ["Proyecto Integral de Identidad y Papelería", "[ByM Consorcios - Administración] (completar)"]
+    ["Diseño UX - UI", "(Diseño de Página Web) para Refi Comunidad [https://reficomunidad.ar/]\nJulio 2023 - Septiembre 2024"],
+    ["Proyecto Integral de Identidad y Papelería", "— [ByM Consorcios - Administración de Consorcios]\nJulio 2023"],
+    ["Otros trabajos", "2023-2026 Moza en catering Fittipaldi\n2022-2023 Niñera"]
   ],
   herramientas: [["ps","Avanzado"],["max","Avanzado"],["figma","Intermedio"],["pr","Intermedio"],["a","Intermedio"],["max2","Intermedio"],["pt","Básico"],["blender","Básico"],["ae","Básico"],["id","Básico"]],
   soft: "Visión integral y estratégica de proyectos.\nCuriosidad y versatilidad creativa.\nActitud colaborativa y empática.\nAutogestión y adaptabilidad al trabajo remoto.",
@@ -30,5 +39,5 @@ const PROYECTOS = [
     procesoTitulo: "3D PROCESS",
     proceso: "El proceso de creación comenzó con la digitalización del model sheet dibujado a mano para modelar la base en 3ds Max. Posteriormente, se realizó el texturizado en Adobe Substance 3D Painter. La animación corporal y facial se hizo en 3ds Max, utilizando el modificador Morpher para controlar y detallar cada expresión de los personajes\n\nThe creation process began by digitizing the hand-drawn model sheet to model the base in 3ds Max. Subsequently, texturing was performed in Adobe Substance 3D Painter. Body and facial animation were executed in 3ds Max, using the Morpher modifier to control and refine each of the characters' expressions.",
     detalle: ["img/sheet.png","img/modelado.png"], cierre: bio },
-  ...[2,3,4,5,6].map(n => ({ titulo: "Proyecto " + n, portada: `img/p${n}.png`, banner: `img/p${n}.png`, intro: "Descripción del proyecto.", galeria: [], procesoTitulo: "Proceso", proceso: "Contá acá cómo lo hiciste.", detalle: [], cierre: "" }))
+  ...[2,3,5,6].map(n => ({ titulo: "Proyecto " + (n > 3 ? n - 1 : n), portada: `img/p${n}.png`, banner: `img/p${n}.png`, intro: "Descripción del proyecto.", galeria: [], procesoTitulo: "Proceso", proceso: "Contá acá cómo lo hiciste.", detalle: [], cierre: "" }))
 ];

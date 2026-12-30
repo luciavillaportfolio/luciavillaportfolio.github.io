@@ -5,8 +5,10 @@ $('footer').innerHTML=`<div class="redes">${redes()}</div><p>${S.footer}</p><img
 document.querySelectorAll('[data-t]').forEach(e=>e.textContent=S[e.dataset.t]);
 document.querySelectorAll('[data-i]').forEach(e=>e.src=S[e.dataset.i]);
 if($('.grid')){
+ $('#mail').href='mailto:'+S.email; $('#correo').textContent=S.email;
+ if(S.whatsapp) $('#wa').href='https://wa.me/'+S.whatsapp; else $('#wa').remove();
  $('.grid').innerHTML=PROYECTOS.map((p,i)=>`<a href="proyecto.html?p=${i}"><img src="${p.portada}" alt="${p.titulo}"></a>`).join('');
- $('#exp').innerHTML=S.experiencia.map(([t,d])=>`<h3>${t}</h3><p class="pre">${d}</p>`).join('');
+ $('#exp').innerHTML=S.experiencia.map(([t,d])=>`<h3 class="${t.startsWith('Proyectos')||t.startsWith('Otros')?'grande':''}">${t}</h3><p class="pre">${d}</p>`).join('');
  $('.tools').innerHTML=S.herramientas.map(([i,n])=>`<span><img src="img/${i}.png" alt="${i}">${n}</span>`).join('');
 }else{
  const p=PROYECTOS[new URLSearchParams(location.search).get('p')]||PROYECTOS[0];
@@ -15,3 +17,4 @@ if($('.grid')){
 }
 const o=new IntersectionObserver(l=>l.forEach(x=>x.isIntersecting&&x.target.classList.add('ver')),{threshold:.1});
 document.querySelectorAll('.rev').forEach(e=>o.observe(e));
+$('footer>img').onclick=()=>scrollTo({top:0,behavior:'smooth'});
